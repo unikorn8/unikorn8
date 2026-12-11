@@ -43,16 +43,16 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=unikorn8&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=unikorn8&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=unikorn8&theme=tokyonight" alt="profile details" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=unikorn8&theme=tokyonight" alt="stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=unikorn8&theme=tokyonight" alt="top languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=unikorn8&theme=tokyonight&hide_border=true" alt="streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=unikorn8&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
 </p>
 
 ---
