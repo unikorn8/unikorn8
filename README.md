@@ -34,8 +34,14 @@
 
 ### 🛠️ Tech stack and tools
 
+<p align="center"><b>Development</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,python,git,github,vscode,figma,webflow,framer,ps,ai,vercel&perline=9" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,python,git,github,vscode,vercel&perline=13" alt="development skills" />
+</p>
+
+<p align="center"><b>Design and no-code</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=figma,webflow,framer,ps,ai&theme=light" alt="design skills" />
 </p>
 
 ---
