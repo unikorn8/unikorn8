@@ -6,7 +6,7 @@
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/unikorn8">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Brand+%26+UI%2FUX+Designer;Building+web+apps+%26+products;Performance+Head+%40+ZEHNOX;Founder+of+Codeverse;Based+in+Mirpur%2C+AJK+%F0%9F%87%B5%F0%9F%87%B0" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Brand+%26+UI%2FUX+Designer;Building+web+apps+%26+products;Founder+of+Codeverse;Based+in+Mirpur%2C+AJK+%F0%9F%87%B5%F0%9F%87%B0" alt="Typing SVG" />
   </a>
 </p>
 
@@ -21,7 +21,6 @@
 <img align="right" width="320" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="coding gif" />
 
 - 🎨 Brand identity, logo and UI/UX designer, working with clients worldwide
-- 🚀 Performance Head at **[ZEHNOX](https://zehnox.com)**, a software house for web, apps, marketing and AI training
 - 🏢 Building **[Codeverse](https://codeverse.uk)**, my own software brand
 - 🎟️ Co-building **[TicketHai](https://tickethai.com)**, a slot booking and ticketing platform
 - 🛒 Currently working on **dukaan-pos**, an offline-first POS and khata app for local shops
@@ -79,7 +78,6 @@
 ### 🤝 Let's connect
 
 <p align="center">
-  <a href="https://zehnox.com"><img src="https://img.shields.io/badge/ZEHNOX-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://codeverse.uk"><img src="https://img.shields.io/badge/Codeverse-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://tickethai.com"><img src="https://img.shields.io/badge/TicketHai-ff5a5f?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </p>
