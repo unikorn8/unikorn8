@@ -41,7 +41,9 @@
 
 <p align="center"><b>Design and no-code</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=figma,webflow,framer,ps,ai&theme=light" alt="design skills" />
+  <img src="https://skillicons.dev/icons?i=figma,webflow" alt="Figma and Webflow" />&nbsp;
+  <img height="44" src="https://cdn.simpleicons.org/framer/white" alt="Framer" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=ps,ai" alt="Photoshop and Illustrator" />
 </p>
 
 ---
