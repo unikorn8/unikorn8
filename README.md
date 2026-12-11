@@ -35,7 +35,7 @@
 ### 🛠️ Tech stack and tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,python,git,github,vscode,figma,ps,ai,vercel&perline=8" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,python,git,github,vscode,figma,webflow,framer,ps,ai,vercel&perline=9" alt="skills" />
 </p>
 
 ---
