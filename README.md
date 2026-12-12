@@ -6,7 +6,7 @@
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/unikorn8">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Brand+%26+UI%2FUX+Designer;Building+web+apps+%26+products;Founder+of+Codeverse;Based+in+Mirpur%2C+AJK+%F0%9F%87%B5%F0%9F%87%B0" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Brand+%26+UI%2FUX+Designer;Building+web+apps+%26+products;Director+at+Codeverse;Based+in+Mirpur%2C+AJK+%F0%9F%87%B5%F0%9F%87%B0" alt="Typing SVG" />
   </a>
 </p>
 
